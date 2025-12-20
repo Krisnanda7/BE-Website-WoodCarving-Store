@@ -27,7 +27,7 @@ class Product extends Model
     
     protected $appends = ['thumbnail_url', 'gallery_urls'];
 
-    public function getThumbnailUrlAttribute()
+    public function getThumbnailUrlAttribute()  
     {
         if (!$this->thumbnail) return null;
 

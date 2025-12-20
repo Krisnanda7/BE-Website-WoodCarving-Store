@@ -33,25 +33,27 @@ class ProductForm
                     ->nullable(),
 
                FileUpload::make('thumbnail')
-    ->image()
-    ->disk('public')
-    ->directory('products/thumbnail')
-    ->fetchFileInformation(false)
-    ->imagePreviewHeight('60px')
-    ->openable(false)
-    ->downloadable(false),
+                    ->image()
+                    ->disk('public')
+                    ->directory('products/thumbnail')
+                    ->maxSize(5120)
+                    ->fetchFileInformation(false)
+                    ->imagePreviewHeight('60px')
+                    ->openable(false)
+                    ->downloadable(false),
 
-FileUpload::make('gallery')
-    ->image()
-    ->multiple()
-    ->disk('public')
-    ->directory('products/gallery')
-    ->fetchFileInformation(false)
-    ->reorderable()
-    ->imagePreviewHeight('60px')
-    ->openable(false)
-    ->downloadable(false),
-
+                FileUpload::make('gallery')
+                    ->image()
+                    ->multiple()
+                    ->disk('public')
+                    ->maxFiles(5)
+                    ->maxSize(5120)
+                    ->directory('products/gallery')
+                    ->fetchFileInformation(false)
+                    ->reorderable()
+                    ->imagePreviewHeight('60px')
+                    ->openable(false)
+                    ->downloadable(false),
             ]);
     }
 }
