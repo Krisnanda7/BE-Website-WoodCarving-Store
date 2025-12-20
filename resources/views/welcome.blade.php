@@ -330,7 +330,7 @@
         <div class="card">
             <div class="logo">🪵</div>
             
-            <h1>Mutrawoodcarving</h1>
+            <h1>Mutra Admin</h1>
             <p class="subtitle">Admin Management Portal</p>
             
             <p class="description">
